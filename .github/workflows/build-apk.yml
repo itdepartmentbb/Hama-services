@@ -20,6 +20,12 @@ jobs:
 
       - name: Build APK with Gradle
         run: |
+          if [ ! -f .env.example ] && [ -f env.example ]; then
+            cp env.example .env.example
+          fi
+          if [ ! -f .env.example ]; then
+            touch .env.example
+          fi
           chmod +x gradlew
           ./gradlew assembleDebug
 
