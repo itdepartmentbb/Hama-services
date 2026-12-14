@@ -1,0 +1,6 @@
+{
+  "name": "الخدمات الفنية - حماة",
+  "description": "بوابة المهام والإجازات وإدارة الموارد البشرية لمديرية الخدمات الفنية بحماة مع دعم العمل دون اتصال والمزامنة مع Google Sheets وإصدار إيصالات PDF رسمية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
